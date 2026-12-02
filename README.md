@@ -16,3 +16,15 @@ Epoch AI's **Chess Puzzles** Inspect task, reconstructed so it can be audited wi
 Logs: https://epoch-benchmarks-production-public.s3.us-east-2.amazonaws.com/inspect_ai_logs/<id>.eval
 (manifest in `audit/logs.csv`).
 
+
+## AA-Omniscience v1.1 (public set)
+
+`bench/aa_omniscience`: Artificial Analysis's AA-Omniscience v1.1, the 300 public
+questions, reconstructed from the dataset card of
+`ArtificialAnalysis/AA-Omniscience-Public-v1.1` (revision
+`1f9cbcec472000b28f9782205f1ef9498b45bd21`), which publishes the answer and grader
+prompts (copied verbatim into `bench/task/aa_omniscience/prompts.py`). The CSV is bundled
+from that revision. The grader is bound through the `grader` model role (AA uses
+GPT-5.6 Luna at medium reasoning; set it with `--model-role grader=...` and the role's
+`reasoning_effort`). Validated on 2026-12-01 against AA's published public-set scores:
+Claude Fable 5.2 (max) 63.3 vs 64.3, GPT-6 Astra (max) 42.0 vs 43.7.

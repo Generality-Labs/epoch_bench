@@ -1,7 +1,7 @@
 [project]
 name = "epoch-bench"
 version = "0.1.0"
-description = "Epoch AI's Chess Puzzles task, reconstructed from their published source and logs, for auditing"
+description = "Benchmark tasks reconstructed from their published sources, for auditing"
 requires-python = ">=3.11"
 dependencies = ["inspect-ai>=0.3.152"]
 
@@ -14,4 +14,4 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["bench"]
-include = ["bench/task/chess_puzzles/puzzles.csv"]
+include = ["bench/task/chess_puzzles/puzzles.csv", "bench/task/aa_omniscience/aa_omniscience_public_v1_1.csv"]
